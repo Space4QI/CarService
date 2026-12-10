@@ -1,0 +1,6 @@
+.idea/
+.env
+bin/
+*.exe
+*.log
+coverage.out
